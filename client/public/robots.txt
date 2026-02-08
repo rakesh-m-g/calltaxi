@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /driver/
+Disallow: /admin/
+
+Sitemap: https://calltaxi.app/sitemap.xml
